@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/CopyFeedback.tsx","./src/components/PasswordGeneratorPanel.tsx","./src/components/PasswordItem.tsx","./src/components/PasswordList.tsx","./src/hooks/usePasswordGenerator.ts","./src/types/index.ts","./src/utils/clipboard.ts","./src/utils/password.ts"],"version":"5.9.3"}
